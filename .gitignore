@@ -1,0 +1,11 @@
+# Editor/IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs ou temporários
+*.log
+*.tmp
